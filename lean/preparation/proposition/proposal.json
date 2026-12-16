@@ -1,0 +1,90 @@
+{
+  "clauses": [
+    {
+      "excerpt": "h(3)",
+      "id": "three",
+      "lean_fragment": "listBound778 3 9",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\le 9",
+      "id": "threshold",
+      "lean_fragment": "D ≤ d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "h(3)",
+      "id": "types",
+      "lean_fragment": "∃ U ∈ L, same778 T U",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-5ca817a7ce08881d8b0754b67cfb8f9216618df5",
+  "reading": {
+    "en": {
+      "contribution": "It connects a finite linear infeasibility argument to a uniform bound on combinatorial types.",
+      "credit": "Meisinger, Kleinschmidt and Kalai proved the rational case. Karu supplied the nonnegativity needed to apply their argument over the reals. The Garden states the resulting bound.",
+      "motivation": "Can a bounded set of three-dimensional shapes always be found starting in dimension nine?",
+      "statement": "There exists a finite list of convex three-polytopes such that every convex polytope of dimension at least nine has a three-face combinatorially equivalent to some entry.",
+      "title": "A finite list of three-face types in dimensions nine and above"
+    },
+    "zh": {
+      "contribution": "该结论把有限线性不等式组的不可行性与组合型的一致界联系起来。",
+      "credit": "Meisinger、Kleinschmidt 和 Kalai 证明了有理情形。Karu 补足将其论证推广到实坐标所需的非负性，题库给出了由此得到的界。",
+      "motivation": "从九维起，能否总在有限种三维组合型中找到一个面？",
+      "statement": "存在一份凸三维多胞体的有限列表，使每个维数至少为九的凸多胞体都有一个三维面组合等价于表中某项。",
+      "title": "九维起的三维面有限列表"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-065606-6C28-NineDimensionsForceFiniteThreeFaceList",
+  "review_scope": {
+    "boundary_cases": "There is no assertion of optimality at nine.",
+    "correspondence": {
+      "conclusion": "The statement fixes the least permitted ambient dimension at nine.",
+      "correspondence": "The old argument uses nonnegative flag forms on faces, quotients and duals. Karu supplies the necessary nonnegativity. Fewer than 78 vertices or fewer than 78 facets bounds both counts by the three-dimensional Euler inequalities. A bounded vertex set admits finitely many families of subsets, hence finitely many face lattices.",
+      "definitions": "Every face of a finite real convex hull is exposed. Its trace consists of all generators on a supporting hyperplane and spans the face by convex combinations. Traces preserve and reflect inclusion, even with redundant generators. The span of differences gives affine dimension. The zero functional includes the whole polytope. A finite set of three-dimensional generators for each type suffices.",
+      "hypotheses": "There is no rationality condition.",
+      "reviewer": "site-review-cJgLyOOz8l3wppeRaBFsxPby8gb5G_7C69-Dvsu36k0",
+      "scope": "No bound of thirteen facets at dimension nine is claimed.",
+      "source_statement": "There exists a finite list of convex three-polytopes such that every convex polytope of dimension at least nine has a three-face combinatorially equivalent to some entry."
+    },
+    "dependencies": "Toric g nonnegativity and the published computer-assisted argument.",
+    "domains": "Real polytopes of dimension at least nine.",
+    "nonvacuity": "The list must include the tetrahedron by considering simplices.",
+    "preparer": "site-publication-5ca817a7ce08881d8b0754b67cfb8f9216618df5",
+    "reviewer": "site-review-cJgLyOOz8l3wppeRaBFsxPby8gb5G_7C69-Dvsu36k0",
+    "source_sha256": "536300a392ed2591a13b8d6b18ebd31d367789711d08a45dd54b5898bd7cfb3c",
+    "target_digest": "df59a223edd00d3b30ffebcad7c889d1d9a0525905739ef4d5dc9dd3babe587c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Günter Meisinger",
+      "Peter Kleinschmidt",
+      "Gil Kalai",
+      "Kalle Karu"
+    ],
+    "locator": "Open Problem Garden, node 778, final paragraph, three-dimensional list",
+    "path": "README.md",
+    "prior_credit": "Meisinger, Kleinschmidt and Kalai proved the rational case. Karu supplied the nonnegativity needed to apply their argument over the reals. The Garden states the resulting bound.",
+    "revision": "5ca817a7ce08881d8b0754b67cfb8f9216618df5",
+    "sha256": "536300a392ed2591a13b8d6b18ebd31d367789711d08a45dd54b5898bd7cfb3c"
+  },
+  "source_digest": "536300a392ed2591a13b8d6b18ebd31d367789711d08a45dd54b5898bd7cfb3c",
+  "sources": {
+    "README.md": {
+      "sha256": "536300a392ed2591a13b8d6b18ebd31d367789711d08a45dd54b5898bd7cfb3c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Order.Hom.Basic\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Finset.Powerset\nimport Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs\nimport Mathlib.LinearAlgebra.Dimension.Finrank\n\nabbrev Pt778 (d : ℕ) := Fin d → ℝ\n\nnoncomputable def dim778 {d : ℕ} (S : Finset (Pt778 d)) : ℕ :=\n  Module.finrank ℝ (vectorSpan ℝ (S : Set (Pt778 d)))\n\ndef supporting778 {d : ℕ} (S T : Finset (Pt778 d)) : Prop :=\n  T.Nonempty ∧ ∃ L : Pt778 d →ₗ[ℝ] ℝ, ∃ a : ℝ,\n    (∀ x ∈ S, L x ≤ a) ∧ ∀ x ∈ S, (x ∈ T ↔ L x = a)\n\nnoncomputable def faces778 {d : ℕ} (S : Finset (Pt778 d)) (k : ℕ) :\n    Finset (Finset (Pt778 d)) := by\n  classical\n  exact S.powerset.filter fun T => supporting778 S T ∧ dim778 T = k\n\nabbrev Lattice778 {d : ℕ} (S : Finset (Pt778 d)) :=\n  {T : Finset (Pt778 d) // T ⊆ S ∧ (T = ∅ ∨ supporting778 S T)}\n\ndef same778 {d e : ℕ} (S : Finset (Pt778 d)) (T : Finset (Pt778 e)) : Prop :=\n  Nonempty (Lattice778 S ≃o Lattice778 T)\n\ndef listBound778 (k D : ℕ) : Prop :=\n  ∃ L : Finset (Finset (Pt778 k)), (∀ U ∈ L, U.Nonempty ∧ dim778 U = k) ∧\n    ∀ d : ℕ, D ≤ d → ∀ S : Finset (Pt778 d), S.Nonempty → dim778 S = d →\n      ∃ T ∈ faces778 S k, ∃ U ∈ L, same778 T U\n\ndef wishpool_target_prop : Prop :=\n  listBound778 3 9",
+    "state": "preparing",
+    "target_digest": "df59a223edd00d3b30ffebcad7c889d1d9a0525905739ef4d5dc9dd3babe587c"
+  },
+  "target_id": "proposition"
+}
