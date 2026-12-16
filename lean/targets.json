@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "df59a223edd00d3b30ffebcad7c889d1d9a0525905739ef4d5dc9dd3babe587c",
-      "source": {
-        "revision": "5ca817a7ce08881d8b0754b67cfb8f9216618df5",
-        "path": "README.md",
-        "sha256": "536300a392ed2591a13b8d6b18ebd31d367789711d08a45dd54b5898bd7cfb3c",
-        "authors": [
-          "Günter Meisinger",
-          "Peter Kleinschmidt",
-          "Gil Kalai",
-          "Kalle Karu"
-        ],
-        "locator": "Open Problem Garden, node 778, final paragraph, three-dimensional list",
-        "prior_credit": "Meisinger, Kleinschmidt and Kalai proved the rational case. Karu supplied the nonnegativity needed to apply their argument over the reals. The Garden states the resulting bound."
-      },
       "reading": {
         "en": {
           "statement": "There exists a finite list of convex three-polytopes such that every convex polytope of dimension at least nine has a three-face combinatorially equivalent to some entry.",
@@ -38,7 +23,46 @@
           "title": "九维起的三维面有限列表",
           "value": "该结论把有限线性不等式组的不可行性与组合型的一致界联系起来。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "There is no assertion of optimality at nine.",
+        "correspondence": {
+          "conclusion": "The statement fixes the least permitted ambient dimension at nine.",
+          "correspondence": "The old argument uses nonnegative flag forms on faces, quotients and duals. Karu supplies the necessary nonnegativity. Fewer than 78 vertices or fewer than 78 facets bounds both counts by the three-dimensional Euler inequalities. A bounded vertex set admits finitely many families of subsets, hence finitely many face lattices.",
+          "definitions": "Every face of a finite real convex hull is exposed. Its trace consists of all generators on a supporting hyperplane and spans the face by convex combinations. Traces preserve and reflect inclusion, even with redundant generators. The span of differences gives affine dimension. The zero functional includes the whole polytope. A finite set of three-dimensional generators for each type suffices.",
+          "hypotheses": "There is no rationality condition.",
+          "reviewer": "site-review-cJgLyOOz8l3wppeRaBFsxPby8gb5G_7C69-Dvsu36k0",
+          "scope": "No bound of thirteen facets at dimension nine is claimed.",
+          "source_statement": "There exists a finite list of convex three-polytopes such that every convex polytope of dimension at least nine has a three-face combinatorially equivalent to some entry."
+        },
+        "dependencies": "Toric g nonnegativity and the published computer-assisted argument.",
+        "domains": "Real polytopes of dimension at least nine.",
+        "evidence": {
+          "audit_sha256": "e6b151d6bed73ce9aa7e922b1b39c8592eb11a701338631792caaf7f95933b21",
+          "owner_pull_request": 1,
+          "proposal_sha256": "683abe769168f0aee31c0ca81a1ce7a40e8768d0c029d159a8b5dbd46164c99c"
+        },
+        "nonvacuity": "The list must include the tetrahedron by considering simplices.",
+        "preparer": "site-publication-5ca817a7ce08881d8b0754b67cfb8f9216618df5",
+        "reviewer": "site-review-cJgLyOOz8l3wppeRaBFsxPby8gb5G_7C69-Dvsu36k0",
+        "source_sha256": "536300a392ed2591a13b8d6b18ebd31d367789711d08a45dd54b5898bd7cfb3c",
+        "target_digest": "df59a223edd00d3b30ffebcad7c889d1d9a0525905739ef4d5dc9dd3babe587c"
+      },
+      "source": {
+        "authors": [
+          "Günter Meisinger",
+          "Peter Kleinschmidt",
+          "Gil Kalai",
+          "Kalle Karu"
+        ],
+        "locator": "Open Problem Garden, node 778, final paragraph, three-dimensional list",
+        "path": "README.md",
+        "prior_credit": "Meisinger, Kleinschmidt and Kalai proved the rational case. Karu supplied the nonnegativity needed to apply their argument over the reals. The Garden states the resulting bound.",
+        "revision": "5ca817a7ce08881d8b0754b67cfb8f9216618df5",
+        "sha256": "536300a392ed2591a13b8d6b18ebd31d367789711d08a45dd54b5898bd7cfb3c"
+      },
+      "state": "ready",
+      "target_digest": "df59a223edd00d3b30ffebcad7c889d1d9a0525905739ef4d5dc9dd3babe587c"
     }
   }
 }

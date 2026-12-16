@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The proof in dimension nine supplies the first allowed threshold. Every higher-dimensional polytope has a nine-face and faces of that face remain faces of the original polytope.",
+      "clause": "three",
+      "conclusion": "The list comparison is specialized to three-dimensional faces in ambient dimensions nine and above. Meisinger, Kleinschmidt and Kalai Theorems 1 and 5 prove the bounded-size three-face result in dimension nine for rational polytopes. Their proof uses convolutions of toric g-number inequalities and the two assumed large-face inequalities. Karu's theorem supplies the nonnegativity for real faces and quotients, so the same dimension-nine infeasible system applies. Three-polytopes with bounded vertices, or bounded facets by polarity, furnish finitely many types.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The list comparison is specialized to three-dimensional faces in ambient dimensions nine and above.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Meisinger, Kleinschmidt and Kalai Theorems 1 and 5 prove the bounded-size three-face result in dimension nine for rational polytopes. Their proof uses convolutions of toric g-number inequalities and the two assumed large-face inequalities. Karu's theorem supplies the nonnegativity for real faces and quotients, so the same dimension-nine infeasible system applies. Three-polytopes with bounded vertices, or bounded facets by polarity, furnish finitely many types.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The list comparison is specialized to three-dimensional faces in ambient dimensions nine and above.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The proof in dimension nine supplies the first allowed threshold. Every higher-dimensional polytope has a nine-face and faces of that face remain faces of the original polytope.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The list comparison is specialized to three-dimensional faces in ambient dimensions nine and above.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The proof in dimension nine supplies the first allowed threshold. Every higher-dimensional polytope has a nine-face and faces of that face remain faces of the original polytope.",
+      "clause": "threshold",
+      "conclusion": "The bound may vary with the chosen face dimension and is chosen before the universal ambient dimension and polytope. Meisinger, Kleinschmidt and Kalai Theorems 1 and 5 prove the bounded-size three-face result in dimension nine for rational polytopes. Their proof uses convolutions of toric g-number inequalities and the two assumed large-face inequalities. Karu's theorem supplies the nonnegativity for real faces and quotients, so the same dimension-nine infeasible system applies. Three-polytopes with bounded vertices, or bounded facets by polarity, furnish finitely many types.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The bound may vary with the chosen face dimension and is chosen before the universal ambient dimension and polytope.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Meisinger, Kleinschmidt and Kalai Theorems 1 and 5 prove the bounded-size three-face result in dimension nine for rational polytopes. Their proof uses convolutions of toric g-number inequalities and the two assumed large-face inequalities. Karu's theorem supplies the nonnegativity for real faces and quotients, so the same dimension-nine infeasible system applies. Three-polytopes with bounded vertices, or bounded facets by polarity, furnish finitely many types.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The bound may vary with the chosen face dimension and is chosen before the universal ambient dimension and polytope.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The proof in dimension nine supplies the first allowed threshold. Every higher-dimensional polytope has a nine-face and faces of that face remain faces of the original polytope.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The bound may vary with the chosen face dimension and is chosen before the universal ambient dimension and polytope.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The proof in dimension nine supplies the first allowed threshold. Every higher-dimensional polytope has a nine-face and faces of that face remain faces of the original polytope.",
+      "clause": "types",
+      "conclusion": "The source proof bounds vertices or facets. Either bound gives finitely many face-lattice types in dimension three. Meisinger, Kleinschmidt and Kalai Theorems 1 and 5 prove the bounded-size three-face result in dimension nine for rational polytopes. Their proof uses convolutions of toric g-number inequalities and the two assumed large-face inequalities. Karu's theorem supplies the nonnegativity for real faces and quotients, so the same dimension-nine infeasible system applies. Three-polytopes with bounded vertices, or bounded facets by polarity, furnish finitely many types.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The source proof bounds vertices or facets. Either bound gives finitely many face-lattice types in dimension three.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Meisinger, Kleinschmidt and Kalai Theorems 1 and 5 prove the bounded-size three-face result in dimension nine for rational polytopes. Their proof uses convolutions of toric g-number inequalities and the two assumed large-face inequalities. Karu's theorem supplies the nonnegativity for real faces and quotients, so the same dimension-nine infeasible system applies. Three-polytopes with bounded vertices, or bounded facets by polarity, furnish finitely many types.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The source proof bounds vertices or facets. Either bound gives finitely many face-lattice types in dimension three.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The proof in dimension nine supplies the first allowed threshold. Every higher-dimensional polytope has a nine-face and faces of that face remain faces of the original polytope.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The source proof bounds vertices or facets. Either bound gives finitely many face-lattice types in dimension three.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "683abe769168f0aee31c0ca81a1ce7a40e8768d0c029d159a8b5dbd46164c99c",
+  "repository": "lean4human/L4H-20261216-065606-6C28-NineDimensionsForceFiniteThreeFaceList",
+  "reviewer_operation": "site-review-cJgLyOOz8l3wppeRaBFsxPby8gb5G_7C69-Dvsu36k0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Meisinger, Kleinschmidt and Kalai Theorems 1 and 5 prove the bounded-size three-face result in dimension nine for rational polytopes. Their proof uses convolutions of toric g-number inequalities and the two assumed large-face inequalities. Karu's theorem supplies the nonnegativity for real faces and quotients, so the same dimension-nine infeasible system applies. Three-polytopes with bounded vertices, or bounded facets by polarity, furnish finitely many types. The Lean target covers the assigned passage with its dimensional and combinatorial scope accounted for.",
+  "source_digest": "536300a392ed2591a13b8d6b18ebd31d367789711d08a45dd54b5898bd7cfb3c",
+  "target_id": "proposition"
+}
