@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065606-6C28-NineDimensionsForceFiniteThreeFaceList",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "df59a223edd00d3b30ffebcad7c889d1d9a0525905739ef4d5dc9dd3babe587c",
+      "source": {
+        "revision": "5ca817a7ce08881d8b0754b67cfb8f9216618df5",
+        "path": "README.md",
+        "sha256": "536300a392ed2591a13b8d6b18ebd31d367789711d08a45dd54b5898bd7cfb3c",
+        "authors": [
+          "Günter Meisinger",
+          "Peter Kleinschmidt",
+          "Gil Kalai",
+          "Kalle Karu"
+        ],
+        "locator": "Open Problem Garden, node 778, final paragraph, three-dimensional list",
+        "prior_credit": "Meisinger, Kleinschmidt and Kalai proved the rational case. Karu supplied the nonnegativity needed to apply their argument over the reals. The Garden states the resulting bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exists a finite list of convex three-polytopes such that every convex polytope of dimension at least nine has a three-face combinatorially equivalent to some entry.",
+          "title": "A finite list of three-face types in dimensions nine and above",
+          "value": "It connects a finite linear infeasibility argument to a uniform bound on combinatorial types."
+        },
+        "zh": {
+          "statement": "存在一份凸三维多胞体的有限列表，使每个维数至少为九的凸多胞体都有一个三维面组合等价于表中某项。",
+          "title": "九维起的三维面有限列表",
+          "value": "该结论把有限线性不等式组的不可行性与组合型的一致界联系起来。"
+        }
+      }
+    }
+  }
 }
